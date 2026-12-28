@@ -6,7 +6,7 @@ public class Pattern_Square{
     public static void main(String[] args) {
         
         int n = 4;
-        int m = 5; 
+        int m =4; 
 
         for( int i=1; i <= n; i++){
 
